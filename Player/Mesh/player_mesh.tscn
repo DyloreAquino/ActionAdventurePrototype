@@ -1,5 +1,11 @@
-[gd_scene load_steps=2 format=3 uid="uid://ctppkbvshpfty"]
+[gd_scene load_steps=2 format=3 uid="uid://b8b1dlu2di718"]
 
-[ext_resource type="PackedScene" uid="uid://vx483qetsjfn" path="res://Player/Mesh/player_test_1.blend" id="1_bwn3m"]
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_yilx7"]
+radius = 1.0
+height = 4.0
 
-[node name="Player Mesh" instance=ExtResource("1_bwn3m")]
+[node name="Player Mesh" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+mesh = SubResource("CapsuleMesh_yilx7")

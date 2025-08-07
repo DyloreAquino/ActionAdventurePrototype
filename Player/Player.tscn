@@ -1,7 +1,7 @@
 [gd_scene load_steps=35 format=3 uid="uid://ctin2l50ba0t1"]
 
 [ext_resource type="Script" uid="uid://c2modnip7ter4" path="res://Player/player.gd" id="1_xhfnw"]
-[ext_resource type="PackedScene" uid="uid://ctppkbvshpfty" path="res://Player/Mesh/player_mesh.tscn" id="2_0j2ni"]
+[ext_resource type="PackedScene" uid="uid://b8b1dlu2di718" path="res://Player/Mesh/player_mesh.tscn" id="2_0j2ni"]
 [ext_resource type="PackedScene" uid="uid://5ifh2wxgx0w5" path="res://Player/Components/DashComponent.tscn" id="2_3mea3"]
 [ext_resource type="Script" uid="uid://bbp5f5hqo7ikp" path="res://Misc/States/state_machine.gd" id="2_kne1u"]
 [ext_resource type="Script" uid="uid://dxexnf7it1xs5" path="res://Player/Player States/player_idle.gd" id="3_e80uo"]

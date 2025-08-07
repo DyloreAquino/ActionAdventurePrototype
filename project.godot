@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="KumotKilabot"
+config/name="ActionAdventurePrototype"
 run/main_scene="uid://cnm3e8ovuivx2"
 config/features=PackedStringArray("4.4", "GL Compatibility")
 config/icon="res://icon.svg"
