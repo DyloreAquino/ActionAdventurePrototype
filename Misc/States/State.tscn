@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dtb4p0q3n37cb"]
+
+[ext_resource type="Script" uid="uid://vono5njpgwk3" path="res://Misc/States/state.gd" id="1_bhw2v"]
+
+[node name="State" type="Node"]
+script = ExtResource("1_bhw2v")

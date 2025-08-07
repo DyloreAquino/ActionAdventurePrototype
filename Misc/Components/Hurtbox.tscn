@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://b5qy7aox6k8vj"]
+
+[ext_resource type="Script" uid="uid://d1h52hehjf77k" path="res://Misc/Components/hurtbox_component.gd" id="1_bq8dj"]
+
+[node name="Hurtbox" type="Area3D"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+monitoring = false
+script = ExtResource("1_bq8dj")

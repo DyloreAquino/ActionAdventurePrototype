@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://lubmehfon1re"]
+
+[ext_resource type="Script" uid="uid://bph5wtqstst5w" path="res://Player/Player States/player_state.gd" id="1_kmkp4"]
+
+[node name="PlayerState" type="Node"]
+script = ExtResource("1_kmkp4")

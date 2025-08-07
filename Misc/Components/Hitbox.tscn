@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://bfb5hl0pnf3jc"]
+
+[ext_resource type="Script" uid="uid://bsf6utvxe7oat" path="res://Misc/Components/hitbox_component.gd" id="1_csmhv"]
+
+[node name="HitboxComponent" type="Area3D"]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+monitorable = false
+script = ExtResource("1_csmhv")

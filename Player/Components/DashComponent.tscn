@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://5ifh2wxgx0w5"]
+
+[ext_resource type="Script" uid="uid://docb8tlk3iqqy" path="res://Player/Components/dash_component.gd" id="1_sguks"]
+
+[node name="DashComponent" type="Node"]
+script = ExtResource("1_sguks")
+dash_speed = 25.0
+dash_duration = 0.23

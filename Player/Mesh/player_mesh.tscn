@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://ctppkbvshpfty"]
+
+[ext_resource type="PackedScene" uid="uid://vx483qetsjfn" path="res://Player/Mesh/player_test_1.blend" id="1_bwn3m"]
+
+[node name="Player Mesh" instance=ExtResource("1_bwn3m")]
